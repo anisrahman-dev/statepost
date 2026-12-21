@@ -1,0 +1,354 @@
+[
+  {
+    "title": "U.S. & World",
+    "sites": [
+      {
+        "name": "ABC News",
+        "url": "https://abcnews.com/US"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/us-news"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/us/"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/"
+      },
+      {
+        "name": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/"
+      },
+      {
+        "name": "Fox News",
+        "url": "https://www.foxnews.com/us"
+      },
+      {
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/section/us"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us"
+      },
+      {
+        "name": "Associated Press",
+        "url": "https://apnews.com/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/"
+      },
+      {
+        "name": "USA TODAY",
+        "url": "https://www.usatoday.com/"
+      },
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/"
+      },
+      {
+        "name": "TIME",
+        "url": "https://time.com/"
+      },
+      {
+        "name": "Christian Science Monitor",
+        "url": "https://www.csmonitor.com/"
+      },
+      {
+        "name": "Semafor",
+        "url": "https://www.semafor.com/"
+      }
+    ]
+  },
+  {
+    "title": "Politics & Investigations",
+    "sites": [
+      {
+        "name": "Politico",
+        "url": "https://www.politico.com/"
+      },
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/"
+      },
+      {
+        "name": "ProPublica",
+        "url": "https://www.propublica.org/"
+      },
+      {
+        "name": "NOTUS",
+        "url": "https://www.notus.org/"
+      },
+      {
+        "name": "Punchbowl News",
+        "url": "https://punchbowl.news/"
+      },
+      {
+        "name": "FactCheck.org",
+        "url": "https://www.factcheck.org/"
+      },
+      {
+        "name": "Center for Public Integrity",
+        "url": "https://publicintegrity.org/"
+      },
+      {
+        "name": "The Dispatch",
+        "url": "https://thedispatch.com/"
+      }
+    ]
+  },
+  {
+    "title": "Regional & Local",
+    "sites": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com/"
+      },
+      {
+        "name": "Gothamist",
+        "url": "https://gothamist.com/"
+      },
+      {
+        "name": "Chicago Sun-Times",
+        "url": "https://chicago.suntimes.com/"
+      },
+      {
+        "name": "The Seattle Times",
+        "url": "https://www.seattletimes.com/"
+      },
+      {
+        "name": "The Boston Globe",
+        "url": "https://www.bostonglobe.com/"
+      },
+      {
+        "name": "The Philadelphia Inquirer",
+        "url": "https://www.inquirer.com/"
+      },
+      {
+        "name": "The Baltimore Banner",
+        "url": "https://www.thebaltimorebanner.com/"
+      },
+      {
+        "name": "Miami Herald",
+        "url": "https://www.miamiherald.com/"
+      },
+      {
+        "name": "The Atlanta Journal-Constitution",
+        "url": "https://www.ajc.com/"
+      },
+      {
+        "name": "The Texas Tribune",
+        "url": "https://www.texastribune.org/"
+      },
+      {
+        "name": "The Dallas Morning News",
+        "url": "https://www.dallasnews.com/"
+      },
+      {
+        "name": "The Denver Post",
+        "url": "https://www.denverpost.com/"
+      },
+      {
+        "name": "The Minnesota Star Tribune",
+        "url": "https://www.startribune.com/"
+      },
+      {
+        "name": "Detroit Free Press",
+        "url": "https://www.freep.com/"
+      },
+      {
+        "name": "San Francisco Chronicle",
+        "url": "https://www.sfchronicle.com/"
+      },
+      {
+        "name": "CalMatters",
+        "url": "https://calmatters.org/"
+      },
+      {
+        "name": "Honolulu Civil Beat",
+        "url": "https://www.civilbeat.org/"
+      },
+      {
+        "name": "Anchorage Daily News",
+        "url": "https://www.adn.com/"
+      },
+      {
+        "name": "WBUR",
+        "url": "https://www.wbur.org/news"
+      },
+      {
+        "name": "Billy Penn",
+        "url": "https://billypenn.com/"
+      },
+      {
+        "name": "The Nevada Independent",
+        "url": "https://thenevadaindependent.com/"
+      },
+      {
+        "name": "Chalkbeat",
+        "url": "https://www.chalkbeat.org/"
+      },
+      {
+        "name": "The Hechinger Report",
+        "url": "https://hechingerreport.org/"
+      }
+    ]
+  },
+  {
+    "title": "Business & Money",
+    "sites": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/"
+      },
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/"
+      },
+      {
+        "name": "The Wall Street Journal",
+        "url": "https://www.wsj.com/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/"
+      },
+      {
+        "name": "Quartz",
+        "url": "https://qz.com/"
+      }
+    ]
+  },
+  {
+    "title": "Technology & Science",
+    "sites": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/"
+      },
+      {
+        "name": "Wired",
+        "url": "https://www.wired.com/"
+      },
+      {
+        "name": "Science News",
+        "url": "https://www.sciencenews.org/"
+      },
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/news/"
+      },
+      {
+        "name": "404 Media",
+        "url": "https://www.404media.co/"
+      },
+      {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/"
+      },
+      {
+        "name": "Universe Today",
+        "url": "https://www.universetoday.com/"
+      },
+      {
+        "name": "Grist",
+        "url": "https://grist.org/"
+      }
+    ]
+  },
+  {
+    "title": "Health",
+    "sites": [
+      {
+        "name": "KFF Health News",
+        "url": "https://kffhealthnews.org/"
+      },
+      {
+        "name": "STAT",
+        "url": "https://www.statnews.com/"
+      },
+      {
+        "name": "MedPage Today",
+        "url": "https://www.medpagetoday.com/"
+      }
+    ]
+  },
+  {
+    "title": "Sports",
+    "sites": [
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/"
+      },
+      {
+        "name": "CBS Sports",
+        "url": "https://www.cbssports.com/"
+      },
+      {
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/"
+      },
+      {
+        "name": "The Athletic",
+        "url": "https://www.nytimes.com/athletic/"
+      },
+      {
+        "name": "Sports Illustrated",
+        "url": "https://www.si.com/"
+      },
+      {
+        "name": "Awful Announcing",
+        "url": "https://awfulannouncing.com/"
+      },
+      {
+        "name": "Defector",
+        "url": "https://defector.com/"
+      }
+    ]
+  },
+  {
+    "title": "Arts & Entertainment",
+    "sites": [
+      {
+        "name": "Variety",
+        "url": "https://variety.com/"
+      },
+      {
+        "name": "Deadline",
+        "url": "https://deadline.com/"
+      },
+      {
+        "name": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/"
+      },
+      {
+        "name": "Billboard",
+        "url": "https://www.billboard.com/"
+      },
+      {
+        "name": "Stereogum",
+        "url": "https://stereogum.com/"
+      }
+    ]
+  }
+]

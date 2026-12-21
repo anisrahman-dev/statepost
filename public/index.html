@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14100f">
+  <meta name="description" content="U.S. headlines, local reporting, and world news in a swipeable feed.">
+  <title>The Brief</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="site">
+    <main id="content" tabindex="-1">
+      <section id="home" class="view home" aria-label="News feed">
+        <div id="feed-status" class="empty" role="status"><p>Loading news…</p></div>
+        <div id="deck" class="deck" tabindex="0" aria-label="Swipe vertically or use the arrow keys to change stories. Swipe left to open the article inside The Brief." hidden></div>
+      </section>
+      <section id="papers" class="view page" aria-labelledby="papers-title" hidden>
+        <header class="page-head">
+          <h1 id="papers-title">Sources</h1>
+          <p id="directory-count"></p>
+        </header>
+        <div id="directory"></div>
+      </section>
+      <dialog id="reader" class="reader" aria-labelledby="reader-title">
+        <header class="reader-bar">
+          <button id="reader-close" class="icon-button" type="button" aria-label="Back" title="Back">‹</button>
+          <span id="reader-source"></span>
+          <button id="reader-share" class="icon-button" type="button" aria-label="Share story" title="Share story">↗</button>
+        </header>
+        <div id="reader-preview">
+          <div id="reader-photo"></div>
+          <div class="reader-body">
+            <h2 id="reader-title"></h2>
+            <p id="reader-summary"></p>
+            <a id="reader-link" class="primary" target="_blank" rel="noopener noreferrer">Read at the source ↗</a>
+            <div id="reader-related"></div>
+          </div>
+        </div>
+        <section id="reader-embedded" class="reader-embedded" aria-label="Original article" hidden>
+          <div class="reader-original">
+            <div id="reader-frame"></div>
+            <div id="reader-source-status" class="reader-source-status" role="status"></div>
+          </div>
+          <div class="reader-swipe-edge" aria-hidden="true"></div>
+        </section>
+      </dialog>
+    </main>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home" data-view="home" aria-current="page"><i class="nav-icon home-icon" aria-hidden="true"></i>Home</a>
+      <button type="button" data-refresh-news=""><i class="nav-icon reload-icon" aria-hidden="true"></i>Reload</button>
+    </nav>
+    <div id="notice" role="status" class="notice" hidden></div>
+  </div>
+  <dialog id="share-card" class="share-dialog" aria-labelledby="share-title">
+    <form method="dialog">
+      <h2 id="share-title">Share story</h2>
+      <div class="share-options">
+        <button id="share-link" type="button" class="primary">Share link ↗</button>
+        <button id="share-image" type="button" disabled>Creating story card…</button>
+      </div>
+      <div class="share-dialog-actions"><button type="submit" value="cancel">Back</button></div>
+    </form>
+  </dialog>
+  <noscript>Enable JavaScript to read the news.</noscript>
+</body>
+</html>

@@ -1,0 +1,270 @@
+[
+  {
+    "name": "ABC News",
+    "site": "https://abcnews.com/US",
+    "url": "https://abcnews.com/abcnews/usheadlines",
+    "category": "national"
+  },
+  {
+    "name": "NBC News",
+    "site": "https://www.nbcnews.com/us-news",
+    "url": "https://feeds.nbcnews.com/feeds/usnews",
+    "category": "national"
+  },
+  {
+    "name": "CBS News",
+    "site": "https://www.cbsnews.com/us/",
+    "url": "https://www.cbsnews.com/latest/rss/us",
+    "category": "national"
+  },
+  {
+    "name": "NPR",
+    "site": "https://www.npr.org/",
+    "url": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+    "name": "PBS NewsHour",
+    "site": "https://www.pbs.org/newshour/",
+    "url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+  },
+  {
+    "name": "Fox News",
+    "site": "https://www.foxnews.com/us",
+    "url": "https://moxie.foxnews.com/google-publisher/latest.xml"
+  },
+  {
+    "name": "The New York Times",
+    "site": "https://www.nytimes.com/section/us",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
+    "category": "national"
+  },
+  {
+    "name": "Axios",
+    "site": "https://www.axios.com/",
+    "url": "https://api.axios.com/feed/"
+  },
+  {
+    "name": "The Guardian",
+    "site": "https://www.theguardian.com/us",
+    "url": "https://www.theguardian.com/world/rss",
+    "category": "international"
+  },
+  {
+    "name": "Politico",
+    "site": "https://www.politico.com/",
+    "url": "https://rss.politico.com/politics-news.xml",
+    "category": "politics"
+  },
+  {
+    "name": "The Hill",
+    "site": "https://thehill.com/",
+    "url": "https://thehill.com/feed/",
+    "category": "politics"
+  },
+  {
+    "name": "ProPublica",
+    "site": "https://www.propublica.org/",
+    "url": "https://www.propublica.org/feeds/propublica/main"
+  },
+  {
+    "name": "Los Angeles Times",
+    "site": "https://www.latimes.com/",
+    "url": "https://www.latimes.com/index.rss"
+  },
+  {
+    "name": "Gothamist",
+    "site": "https://gothamist.com/",
+    "url": "https://gothamist.com/feed",
+    "category": "local"
+  },
+  {
+    "name": "Chicago Sun-Times",
+    "site": "https://chicago.suntimes.com/",
+    "url": "https://chicago.suntimes.com/rss/index.xml",
+    "category": "local"
+  },
+  {
+    "name": "The Seattle Times",
+    "site": "https://www.seattletimes.com/",
+    "url": "https://www.seattletimes.com/feed/",
+    "category": "local"
+  },
+  {
+    "name": "CNBC",
+    "site": "https://www.cnbc.com/",
+    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "category": "business"
+  },
+  {
+    "name": "MarketWatch",
+    "site": "https://www.marketwatch.com/",
+    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+    "category": "business"
+  },
+  {
+    "name": "The Verge",
+    "site": "https://www.theverge.com/",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "category": "technology"
+  },
+  {
+    "name": "Ars Technica",
+    "site": "https://arstechnica.com/",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "category": "technology"
+  },
+  {
+    "name": "TechCrunch",
+    "site": "https://techcrunch.com/",
+    "url": "https://techcrunch.com/feed/",
+    "category": "technology"
+  },
+  {
+    "name": "Wired",
+    "site": "https://www.wired.com/",
+    "url": "https://www.wired.com/feed/rss",
+    "category": "technology"
+  },
+  {
+    "name": "Science News",
+    "site": "https://www.sciencenews.org/",
+    "url": "https://www.sciencenews.org/feed",
+    "category": "science"
+  },
+  {
+    "name": "NASA",
+    "site": "https://www.nasa.gov/news/",
+    "url": "https://www.nasa.gov/feed/",
+    "category": "science"
+  },
+  {
+    "name": "KFF Health News",
+    "site": "https://kffhealthnews.org/",
+    "url": "https://kffhealthnews.org/feed/",
+    "category": "health"
+  },
+  {
+    "name": "STAT",
+    "site": "https://www.statnews.com/",
+    "url": "https://www.statnews.com/feed/",
+    "category": "health"
+  },
+  {
+    "name": "ESPN",
+    "site": "https://www.espn.com/",
+    "url": "https://www.espn.com/espn/rss/news",
+    "category": "sports"
+  },
+  {
+    "name": "CBS Sports",
+    "site": "https://www.cbssports.com/",
+    "url": "https://www.cbssports.com/rss/headlines/",
+    "category": "sports"
+  },
+  {
+    "name": "Yahoo Sports",
+    "site": "https://sports.yahoo.com/",
+    "url": "https://sports.yahoo.com/rss/",
+    "category": "sports"
+  },
+  {
+    "name": "Variety",
+    "site": "https://variety.com/",
+    "url": "https://variety.com/feed/",
+    "category": "entertainment"
+  },
+  {
+    "name": "Deadline",
+    "site": "https://deadline.com/",
+    "url": "https://deadline.com/feed/",
+    "category": "entertainment"
+  },
+  {
+    "name": "Semafor",
+    "site": "https://www.semafor.com/",
+    "url": "https://www.semafor.com/rss.xml"
+  },
+  {
+    "name": "WBUR",
+    "site": "https://www.wbur.org/news",
+    "url": "https://rss.wbur.org/wbur/rss"
+  },
+  {
+    "name": "Billy Penn",
+    "site": "https://billypenn.com/",
+    "url": "https://billypenn.com/feed/",
+    "category": "local"
+  },
+  {
+    "name": "The Nevada Independent",
+    "site": "https://thenevadaindependent.com/",
+    "url": "https://thenevadaindependent.com/feed",
+    "category": "local"
+  },
+  {
+    "name": "Chalkbeat",
+    "site": "https://www.chalkbeat.org/",
+    "url": "https://www.chalkbeat.org/arc/outboundfeeds/rss/",
+    "category": "education"
+  },
+  {
+    "name": "The Dispatch",
+    "site": "https://thedispatch.com/",
+    "url": "https://thedispatch.com/feed/",
+    "category": "politics"
+  },
+  {
+    "name": "Fortune",
+    "site": "https://fortune.com/",
+    "url": "https://fortune.com/feed/",
+    "category": "business"
+  },
+  {
+    "name": "Quartz",
+    "site": "https://qz.com/",
+    "url": "https://qz.com/rss",
+    "category": "business"
+  },
+  {
+    "name": "The Hechinger Report",
+    "site": "https://hechingerreport.org/",
+    "url": "https://hechingerreport.org/feed/",
+    "category": "education"
+  },
+  {
+    "name": "Universe Today",
+    "site": "https://www.universetoday.com/",
+    "url": "https://www.universetoday.com/feed",
+    "category": "science"
+  },
+  {
+    "name": "Grist",
+    "site": "https://grist.org/",
+    "url": "https://grist.org/feed/",
+    "category": "science"
+  },
+  {
+    "name": "MedPage Today",
+    "site": "https://www.medpagetoday.com/",
+    "url": "https://www.medpagetoday.com/rss/headlines.xml",
+    "category": "health"
+  },
+  {
+    "name": "Awful Announcing",
+    "site": "https://awfulannouncing.com/",
+    "url": "https://awfulannouncing.com/feed",
+    "category": "sports"
+  },
+  {
+    "name": "Defector",
+    "site": "https://defector.com/",
+    "url": "https://defector.com/feed",
+    "category": "sports"
+  },
+  {
+    "name": "Stereogum",
+    "site": "https://stereogum.com/",
+    "url": "https://stereogum.com/feed/",
+    "category": "entertainment"
+  }
+]
