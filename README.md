@@ -23,7 +23,7 @@ To host the site, run the Python server behind an HTTPS reverse proxy on the sam
 
 ## Blogger and GitHub Pages
 
-The Blogger theme and the standalone Pages site share the same layout. GitHub Actions runs the existing feed collector once per build and publishes a static `news.json` file. The example workflow refreshes it every two hours and keeps the previous deployment if a build finds no usable stories. The site and the news file work while your Mac is off.
+The Blogger theme and the standalone Pages site share the same layout. GitHub Actions runs the existing feed collector once per build and publishes a static `news.json` file. The example workflow refreshes it every hour and keeps the previous deployment if a build finds no usable stories. The site and the news file work while your Mac is off.
 
 1. In the GitHub repository, open **Settings → Pages** and set the source to **GitHub Actions**.
 2. In **Actions → Publish The Brief**, select **Run workflow** for the first publish. The deployed Pages URL also works on its own.
